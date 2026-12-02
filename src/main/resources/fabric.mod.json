@@ -2,11 +2,10 @@
 	"schemaVersion": 1,
 	"id": "madeinbedrock",
 	"version": "${version}",
-	"name": "Example Mod",
+	"name": "madeinbedrock",
 	"description": "This is an example description! Tell everyone what your mod is about!",
 	"authors": [
-		"siwudot",
-		"androsite"
+		"Me!"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
@@ -17,18 +16,14 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"com.madeinbedrock.Madeinbedrock"
 		],
-		"client": [
-			"com.example.client.ExampleModClient"
+		"fabric-datagen": [
+			"com.madeinbedrock.MadeinbedrockDataGenerator"
 		]
 	},
 	"mixins": [
-		"madeinbedrock.mixins.json",
-		{
-			"config": "madeinbedrock.client.mixins.json",
-			"environment": "client"
-		}
+		"madeinbedrock.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
